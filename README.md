@@ -14,6 +14,10 @@
 | 홈택스 장애 대응 기획 | SSEM · 2024 | 예약 단계 완료율 38% → 82% |
 | 종합소득세 계산 결과 개선 | SSEM · 2024 | 결제 전환율 2.1%p 상승, 계산 결과 CS 문의 33% 감소 |
 
+## 개인 프로젝트
+
+- [모임 식당 정하기](https://github.com/jiwonds/meal-spot-case-study): 친구 5명이 모임 식당을 정하고 예약하는 서비스 설계. [프로토타입](https://jiwonds.github.io/meal-spot-case-study/prototype/)을 눌러 볼 수 있습니다.
+
 ## 일하는 방식
 
 - 이탈률, CS 문의, 서류 반려 사유에서 문제를 찾습니다.
