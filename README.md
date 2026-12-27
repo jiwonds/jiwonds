@@ -17,6 +17,7 @@
 ## 개인 프로젝트
 
 - [모임 식당 정하기](https://github.com/jiwonds/meal-spot-case-study): 친구 5명이 모임 식당을 정하고 예약하는 서비스 설계. [프로토타입](https://jiwonds.github.io/meal-spot-case-study/prototype/)을 눌러 볼 수 있습니다.
+- [퇴사자 묘지](https://github.com/jiwonds/resignation-graveyard): 회사를 떠난 동료를 묘비로 기억하는 공동 묘지 페이지. [프로토타입](https://jiwonds.github.io/resignation-graveyard/prototype/)을 눌러 볼 수 있습니다.
 
 ## 일하는 방식
 
